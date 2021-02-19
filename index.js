@@ -59,7 +59,7 @@ exports.handler = async (event) => {
       }
     );
 
-
+    await driver.sleep(2000);
 
 
     var submitAppoveBtn = await driver.findElement(By.id('submit_approve_access')).then(function () {
