@@ -1,0 +1,13 @@
+[
+    {
+        "target": "ID ASIGNATURA", 
+        "section": "SECCION ASIGNATURA",
+        "user": "NUMERO EMPLEADO",
+        "schedule": [
+            {
+                "checkin": true, // true cuando es checkin
+                "cron": "56 12 * * 5" // cron expresion
+            }
+        ]
+    }
+]
