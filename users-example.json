@@ -1,0 +1,12 @@
+{
+    "id-empleado": {
+        "email": "email@ucaribe.edu.mx",
+        "password": "magicpassword",
+        "alternativeEmail":"alternativeemail@gmail.com"
+    },
+    "id-empleado2": {
+        "email": "email@ucaribe.edu.mx",
+        "password": "magicpassword",
+        "alternativeEmail":"alternativeemail@gmail.com"
+    }
+}
