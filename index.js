@@ -102,23 +102,17 @@ exports.handler = async (event) => {
 
     await driver.findElement(By.name('cve_seccion')).sendKeys(event.section);
 
-
-
-
     await driver.findElement(By.id(registerType)).click();
 
     await driver.sleep(600);
 
-
-
-    //await (await driver.findElement(By.id('btnSave'))).click();
+    await (await driver.findElement(By.id('btnSave'))).click();
 
     await driver.sleep(2000);
     driver.takeScreenshot().then(
       function (image, err) {
-        var today = new Date();
-        var dateString = today.toISOString().substring(0, 10);
-        require('fs').writeFile(`${event.user}-${event.target}-${event.section}-${event.initial ? 'checkin' : 'checkout'}.png`, image, 'base64', function (err) {
+        var dateString = new Date().toISOString().substring(0, 10);
+        require('fs').writeFile(`${dateString}-${event.user}-${event.target}-${event.section}-${event.initial ? 'checkin' : 'checkout'}.png`, image, 'base64', function (err) {
           console.log(err);
         });
       }
