@@ -12,6 +12,6 @@
   "dependencies": {
     "chromedriver": "^88.0.0",
     "cron": "^1.8.2",
-    "selenium-webdriver": "^4.0.0-alpha.8"
+    "selenium-webdriver": "^4.34.0"
   }
 }
