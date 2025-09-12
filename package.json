@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "chromedriver": "^88.0.0",
+    "chromedriver": "^140.0.1",
     "cron": "^1.8.2",
     "selenium-webdriver": "^4.0.0-alpha.8"
   }
